@@ -9,8 +9,8 @@
 <meta property="og:site_name" content="Zing Producciones" />
 <meta property="og:title" content="Colegio José Manuel Estrada" />
 <meta property="og:description" content="Mis fotos de la fiesta, en vivo 📸" />
-<meta property="og:url" content="https://fotos.zingproducciones.com/colegio-jose-manuel-estrada/" />
-<meta property="og:image" content="https://ndjebnucnuxmyioclxez.supabase.co/storage/v1/object/public/galerias/b3e2e4587ad9400086fcd3efdc8bdce0/portada/og-19acfa6e.jpg" />
+<meta property="og:url" content="https://fotos.zingproducciones.com/josefina/" />
+<meta property="og:image" content="https://ndjebnucnuxmyioclxez.supabase.co/storage/v1/object/public/galerias/b3e2e4587ad9400086fcd3efdc8bdce0/portada/og-530cc2c0.jpg" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
 <meta name="twitter:card" content="summary_large_image" />
@@ -20,10 +20,9 @@
 <body>
 <!-- Pagina generada por la app Zing Fotos (vista previa del link). Carga la web de siempre. -->
 <script>
-// El QR impreso apunta a /josefina: lleva a la direccion nueva con el mismo codigo.
-var q = new URLSearchParams(location.search);
-try { if (!q.has("c")) { var g = localStorage.getItem("zing-codigo-josefina"); if (g) q.set("c", g); } } catch (e) {}
-location.replace("/colegio-jose-manuel-estrada/" + (q.toString() ? "?" + q : ""));
+fetch("/index.html", { cache: "no-cache" }).then((r) => r.text()).then((h) => {
+  document.open(); document.write(h); document.close();
+}).catch(() => { location.replace("/404.html#" + location.pathname); });
 </script>
 </body>
 </html>
